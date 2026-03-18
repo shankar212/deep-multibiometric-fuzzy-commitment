@@ -91,6 +91,6 @@ The orchestration script will process the image datasets, binarize and fuse feat
 - Investigate dynamic ECC block-sizing based on real-time reliability distributions.
 
 ## ✒️ Author
-**[Your Name]**  
-*Machine Learning Engineer & Security Researcher*  
-[Your Contact / LinkedIn / Academic Profile Link]
+**Rathod Shanker**  
+*Machine Learning Engineer & Masters Student*  
+7780772877 / https://www.linkedin.com/in/shanker-rathod/
